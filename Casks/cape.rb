@@ -1,6 +1,6 @@
 cask "cape" do
-  version "0.2.1"
-  sha256 "3f19b1f3defaa4907a0ed13beedc589baaa6a635ebb220f9f626e0d1ec391445"
+  version "0.3.10"
+  sha256 "eb2df3c4bfc7c0e59aaac63f2f5e9cd6c7ac89efcc8b4db4bc0cb83c57bcbcff"
 
   url "https://cdn.cape.so/mac/Cape-#{version}.zip"
   name "Cape"
